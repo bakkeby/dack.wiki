@@ -13,20 +13,18 @@ Example:
 
 ![brightness_before.jpg](filters/brightness/brightness_before.jpg)
 
+**Brighten**
+
 ```rb
 { effect = "brightness", params = ( 50 ) },
 ```
-
-**After**
-
 ![brightness_after_brighten.jpg](filters/brightness/brightness_after_brighten.jpg)
+
+**Darken**
 
 ```rb
 { effect = "brightness", params = ( -50 ) },
 ```
-
-**After**
-
 ![brightness_after_darken.jpg](filters/brightness/brightness_after_darken.jpg)
 
 Back to [[Filters]].
