@@ -15,7 +15,7 @@ Example:
 
 ![grayscale_before.jpg](filters/grayscale/grayscale_before.jpg)
 
-**grayscale**
+**Grayscale**
 
 ```rb
 { effect = "grayscale", params = ( ) },

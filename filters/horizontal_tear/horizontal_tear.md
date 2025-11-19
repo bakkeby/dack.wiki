@@ -12,7 +12,7 @@ Example:
 
 ![horizontal_tear_before.jpg](filters/horizontal_tear/horizontal_tear_before.jpg)
 
-**horizontal_tear**
+**Horizontal tear**
 
 ```rb
 { effect = "horizontal_tear", params = ( 30, 0.02, 8 ) },

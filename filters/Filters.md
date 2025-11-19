@@ -25,3 +25,4 @@ Here is a list of filters.
 | [grayscale](grayscale)                  | Makes the image grayscale |
 | [halftone](halftone)                    | Adds multi-pattern halftone effects with blend and jitter |
 | [horizontal_tear](horizontal_tear)      | Shifts pixels horizontally in a random manner creating glitch effects |
+| [hue](hue)                              | Applies hue rotation |

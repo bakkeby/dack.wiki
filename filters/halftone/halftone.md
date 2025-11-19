@@ -15,7 +15,7 @@ Example:
 
 ![halftone_before.jpg](filters/halftone/halftone_before.jpg)
 
-**halftone**
+**Halftone**
 
 ```rb
 { effect = "halftone", params = ( 8, 45.0, 1, 0.2, 0.05, 2 ) },

@@ -50,7 +50,7 @@ Example:
 
 ![gradient_map_before.jpg](filters/gradient_map/gradient_map_before.jpg)
 
-**gradient_map**
+**Gradient map**
 
 ```rb
 { effect = "gradient_map", params = ( "0:#000000,0.5:#FF0000,1:#FFFFFF" ) },
