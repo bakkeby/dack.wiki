@@ -21,3 +21,4 @@ Here is a list of filters.
 | [film_grain](film_grain)                | Adds film grain effect (additive noise) |
 | [flip](flip)                            | Flip the image horizontally and/or vertically |
 | [ghosting](ghosting)                    | Blends the image with a shifted copy |
+| [gradient_map](gradient_map)            | Applies a gradient color map based on the brightness of each pixel |
