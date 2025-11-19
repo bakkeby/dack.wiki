@@ -20,3 +20,4 @@ Here is a list of filters.
 | [emboss](emboss)                        | A relief filter (also referred to as emboss) |
 | [film_grain](film_grain)                | Adds film grain effect (additive noise) |
 | [flip](flip)                            | Flip the image horizontally and/or vertically |
+| [ghosting](ghosting)                    | Blends the image with a shifted copy |
