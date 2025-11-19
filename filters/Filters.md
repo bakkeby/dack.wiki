@@ -24,3 +24,4 @@ Here is a list of filters.
 | [gradient_map](gradient_map)            | Applies a gradient color map based on the brightness of each pixel |
 | [grayscale](grayscale)                  | Makes the image grayscale |
 | [halftone](halftone)                    | Adds multi-pattern halftone effects with blend and jitter |
+| [horizontal_tear](horizontal_tear)      | Shifts pixels horizontally in a random manner creating glitch effects |
