@@ -22,7 +22,7 @@ Example:
 
 ![chroma_crawl_before.jpg](filters/chroma_crawl/chroma_crawl_before.jpg)
 
-**chroma_crawl**
+**Chroma crawl**
 
 ```rb
 { effect = "chroma_crawl", params = ( 0.014, 0.15 ) },

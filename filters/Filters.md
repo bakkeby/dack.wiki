@@ -11,3 +11,4 @@ Here is a list of filters.
 | [brightness](brightness)                | Brightness adjustment, brightens or darkens the image |
 | [channels](channels)                    | Remove R, G and/or B channels from the image |
 | [chroma_crawl](chroma_crawl)            | Simulates analog-TV chroma crawl effects like shimmering |
+| [chroma_drift](chroma_drift)            | Adds horizontal or vertical chroma shift |
