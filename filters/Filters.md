@@ -7,6 +7,7 @@ Here is a list of filters.
 |-----------------------------------------|--------------------------------------------------------------------|
 | [bloom](bloom)                          | Creates the glow/bloom effect often seen in VHS glare, neon, or CRT scanlines |
 | [block_shuffle](block_shuffle)          | Divides the image into small tiles and then rearrange them in a semi-random pattern |
-| [blur](blur)                            | Simple blur that softens the image. |
-| [brightness](brightness)                | Brightness adjustment, brightens or darkens the image. |
-| [channels](channels)                    | Remove R, G and/or B channels from the image. |
+| [blur](blur)                            | Simple blur that softens the image |
+| [brightness](brightness)                | Brightness adjustment, brightens or darkens the image |
+| [channels](channels)                    | Remove R, G and/or B channels from the image |
+| [chroma_crawl](chroma_crawl)            | Simulates analog-TV chroma crawl effects like shimmering |
