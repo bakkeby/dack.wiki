@@ -18,3 +18,4 @@ Here is a list of filters.
 | [drop_shadow](drop_shadow)              | Aims to create a drop shadow effect based on luminance |
 | [dual_kawase_blur](dual_kawase_blur)    | Dual kawase blur, performs multiple blur iterations for a smoother effect |
 | [emboss](emboss)                        | A relief filter (also referred to as emboss) |
+| [film_grain](film_grain)                | Adds film grain effect (additive noise) |
