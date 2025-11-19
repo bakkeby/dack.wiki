@@ -23,3 +23,4 @@ Here is a list of filters.
 | [ghosting](ghosting)                    | Blends the image with a shifted copy |
 | [gradient_map](gradient_map)            | Applies a gradient color map based on the brightness of each pixel |
 | [grayscale](grayscale)                  | Makes the image grayscale |
+| [halftone](halftone)                    | Adds multi-pattern halftone effects with blend and jitter |
