@@ -12,3 +12,4 @@ Here is a list of filters.
 | [channels](channels)                    | Remove R, G and/or B channels from the image |
 | [chroma_crawl](chroma_crawl)            | Simulates analog-TV chroma crawl effects like shimmering |
 | [chroma_drift](chroma_drift)            | Adds horizontal or vertical chroma shift |
+| [color_bleed](color_bleed)              | Adds horizontal spreading of bright colours |
