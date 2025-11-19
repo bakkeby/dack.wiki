@@ -13,3 +13,4 @@ Here is a list of filters.
 | [chroma_crawl](chroma_crawl)            | Simulates analog-TV chroma crawl effects like shimmering |
 | [chroma_drift](chroma_drift)            | Adds horizontal or vertical chroma shift |
 | [color_bleed](color_bleed)              | Adds horizontal spreading of bright colours |
+| [contrast](contrast)                    | Allows for contrast to be increased or decreased |

@@ -17,7 +17,6 @@ Example:
 ```rb
 { effect = "bloom", params = ( 180, 5, 0.9 ) },
 ```
-
 ![bloom_after.jpg](filters/bloom/bloom_after.jpg)
 
 Back to [[Filters]].
