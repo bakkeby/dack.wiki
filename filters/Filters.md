@@ -16,3 +16,4 @@ Here is a list of filters.
 | [contrast](contrast)                    | Allows for contrast to be increased or decreased |
 | [crt_effect](crt_effect)                | Combination of effects aiming to create a CRT look |
 | [drop_shadow](drop_shadow)              | Aims to create a drop shadow effect based on luminance |
+| [dual_kawase_blur](dual_kawase_blur)    | Dual kawase blur, performs multiple blur iterations for a smoother effect |
