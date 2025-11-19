@@ -6,16 +6,15 @@ Simple blur filter that softens the image.
 
 Example:
 
-```rb
-{ effect = "blur", params = ( 5 ) },
-```
-
 **Before**
 
 ![blur_before.jpg](filters/blur/blur_before.jpg)
 
-**After**
+**Blur**
 
+```rb
+{ effect = "blur", params = ( 5 ) },
+```
 ![blur_after.jpg](filters/blur/blur_after.jpg)
 
 Also see [dual_kawase_blur](dual_kawase_blur).

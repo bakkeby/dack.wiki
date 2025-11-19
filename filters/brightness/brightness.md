@@ -5,7 +5,7 @@
 | randomize (?)            | boolean, 0 or 1     | 1             | 0 = reverse order, 1 = random shuffle |
 | scramble probability     | float, 0.0 to 1.0   | 1.0           | probability of tile being moved |
 
-This filter darken or brighten the wallpaper.
+This filter darkens or brightens the wallpaper.
 
 Example:
 

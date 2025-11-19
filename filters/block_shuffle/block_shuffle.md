@@ -13,16 +13,15 @@ locking rather than as a visual effect applied to wallpapers.
 
 Example:
 
-```rb
-{ effect = "block_shuffle", params = ( 50, 50, 1, 1.0 ) },
-```
-
 **Before**
 
 ![block_shuffle_before.jpg](filters/block_shuffle/block_shuffle_before.jpg)
 
-**After**
+**Block Shuffle**
 
+```rb
+{ effect = "block_shuffle", params = ( 50, 50, 1, 1.0 ) },
+```
 ![block_shuffle_after.jpg](filters/block_shuffle/block_shuffle_after.jpg)
 
 Back to [[Filters]].

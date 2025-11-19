@@ -8,15 +8,15 @@ This filter creates the glow/bloom effect often seen in VHS glare, neon, or CRT 
 
 Example:
 
-```rb
-{ effect = "bloom", params = ( 180, 5, 0.9 ) },
-```
-
 **Before**
 
 ![bloom_before.jpg](filters/bloom/bloom_before.jpg)
 
-**After**
+**Bloom**
+
+```rb
+{ effect = "bloom", params = ( 180, 5, 0.9 ) },
+```
 
 ![bloom_after.jpg](filters/bloom/bloom_after.jpg)
 
