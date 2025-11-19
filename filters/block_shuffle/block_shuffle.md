@@ -8,6 +8,9 @@
 This filter divides the image into small squares (tiles) and then rearrange them in a deterministic
 or semi-random pattern.
 
+This is more intended for obfuscating / scrambling desktop screenshots in the context of screen
+locking rather than as a visual effect applied to wallpapers.
+
 Example:
 
 ```rb
@@ -23,4 +26,3 @@ Example:
 ![block_shuffle_after.jpg](filters/block_shuffle/block_shuffle_after.jpg)
 
 Back to [[Filters]].
-
