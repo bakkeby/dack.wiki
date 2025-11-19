@@ -22,3 +22,4 @@ Here is a list of filters.
 | [flip](flip)                            | Flip the image horizontally and/or vertically |
 | [ghosting](ghosting)                    | Blends the image with a shifted copy |
 | [gradient_map](gradient_map)            | Applies a gradient color map based on the brightness of each pixel |
+| [grayscale](grayscale)                  | Makes the image grayscale |
