@@ -19,3 +19,4 @@ Here is a list of filters.
 | [dual_kawase_blur](dual_kawase_blur)    | Dual kawase blur, performs multiple blur iterations for a smoother effect |
 | [emboss](emboss)                        | A relief filter (also referred to as emboss) |
 | [film_grain](film_grain)                | Adds film grain effect (additive noise) |
+| [flip](flip)                            | Flip the image horizontally and/or vertically |
