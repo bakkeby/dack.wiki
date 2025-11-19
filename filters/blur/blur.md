@@ -20,4 +20,3 @@ Example:
 Also see [dual_kawase_blur](dual_kawase_blur).
 
 Back to [[Filters]].
-
