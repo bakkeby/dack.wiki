@@ -49,3 +49,4 @@ Here is a list of filters.
 | [vhs_jitter](vhs_jitter)                   | Simulates the VHS jitter effect |
 | [vignette](vignette)                       | Adds a vignette around all monitors |
 | [vhs_warp_chroma](vhs_warp_chroma)         | Adds VHS distortion |
+| [wallpaper](wallpaper)                     | Loads a wallpaper image from a file |
