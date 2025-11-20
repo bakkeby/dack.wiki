@@ -43,3 +43,4 @@ Here is a list of filters.
 | [screenshot](screenshot)                   | Takes a screenshot of the current desktop |
 | [sobel](sobel)                             | Applies edge detection |
 | [soft_noise](soft_noise)                   | Generates softer noise |
+| [solid_color](solid_color)                 | Draws a solid colour |
