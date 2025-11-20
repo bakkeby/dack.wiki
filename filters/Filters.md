@@ -28,3 +28,4 @@ Here is a list of filters.
 | [hue](hue)                              | Applies hue rotation |
 | [image](image)                          | Loads an image to be blended on top of the wallpaper |
 | [invert](invert)                        | Inverts the colours in the image |
+| [logo](logo)                            | Draws a series of rectangles to make up a logo |
