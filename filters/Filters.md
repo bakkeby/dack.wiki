@@ -30,3 +30,4 @@ Here is a list of filters.
 | [invert](invert)                        | Inverts the colours in the image |
 | [logo](logo)                            | Draws a series of rectangles to make up a logo |
 | [mask](mask)                            | Loads an image to be used as an overlay mask |
+| [modulation_glitch](modulation_glitch)  | Applies jitter, color modulation, noise and RGB separation |
