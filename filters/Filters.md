@@ -46,5 +46,6 @@ Here is a list of filters.
 | [solid_color](solid_color)                 | Draws a solid colour |
 | [temperature](temperature)                 | Adjusts the colour balance of the image |
 | [tint](tint)                               | Blend each pixel with a tint color |
-| [vignette](vignette)                       | Adds a vignette around all monitors |
 | [vhs_jitter](vhs_jitter)                   | Simulates the VHS jitter effect |
+| [vignette](vignette)                       | Adds a vignette around all monitors |
+| [vhs_warp_chroma](vhs_warp_chroma)         | Adds VHS distortion |
