@@ -41,3 +41,4 @@ Here is a list of filters.
 | [saturation](saturation)                   | Adjusts color saturation |
 | [scanlines](scanlines)                     | Adds simple scanlines |
 | [screenshot](screenshot)                   | Takes a screenshot of the current desktop |
+| [sobel](sobel)                             | Applies edge detection |
