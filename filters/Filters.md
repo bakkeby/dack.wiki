@@ -35,3 +35,5 @@ Here is a list of filters.
 | [pixelate](pixelate)                       | Pixelates the image based on block size |
 | [posterize](posterize)                     | Reduces the number of colors in the image |
 | [posterize_bit_depth](posterize_bit_depth) | Reduces the bit depth of the image |
+| [rain_shift_vert](rain_shift_vert)         | Creates vertical distortion that may resemble rain |
+| [rain_shift_horz](rain_shift_horz)         | Creates horizontal distortion that may resemble rain |
