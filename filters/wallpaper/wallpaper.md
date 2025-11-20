@@ -26,6 +26,13 @@ Example:
 { effect = "wallpaper", params = ( "~/Graphics/wallpapers/" ) },
 ```
 
+Tip: if you have monitors of different sizes then you can organise wallpapers in directories
+based on size and make dack load wallpapers specific for the monitor, e.g.
+
+```rb
+{ effect = "wallpaper", params = ( "~/Graphics/wallpapers/2560x1080/", "~/Graphics/wallpapers/1080x1920/" ) },
+```
+
 Also see:
    - [image](image)
    - [mask](mask)

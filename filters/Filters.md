@@ -50,3 +50,4 @@ Here is a list of filters.
 | [vignette](vignette)                       | Adds a vignette around all monitors |
 | [vhs_warp_chroma](vhs_warp_chroma)         | Adds VHS distortion |
 | [wallpaper](wallpaper)                     | Loads a wallpaper image from a file |
+| [wave_distortion](wave_distortion)         | Generates wave distortion |
