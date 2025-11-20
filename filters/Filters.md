@@ -39,3 +39,4 @@ Here is a list of filters.
 | [rain_shift_horz](rain_shift_horz)         | Creates horizontal distortion that may resemble rain |
 | [root_wallpaper](root_wallpaper)           | Use the existing wallpaper as the base image |
 | [saturation](saturation)                   | Adjusts color saturation |
+| [scanlines](scanlines)                     | Adds simple scanlines |
