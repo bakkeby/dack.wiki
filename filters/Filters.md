@@ -40,3 +40,4 @@ Here is a list of filters.
 | [root_wallpaper](root_wallpaper)           | Use the existing wallpaper as the base image |
 | [saturation](saturation)                   | Adjusts color saturation |
 | [scanlines](scanlines)                     | Adds simple scanlines |
+| [screenshot](screenshot)                   | Takes a screenshot of the current desktop |
