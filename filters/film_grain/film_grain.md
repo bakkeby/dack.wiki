@@ -17,4 +17,8 @@ Example:
 ```
 ![film_grain_after.jpg](filters/film_grain/film_grain_after.jpg)
 
+Also see:
+   - [noise](noise)
+   - [soft_noise](soft_noise)
+
 Back to [[Filters]].

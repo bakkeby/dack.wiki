@@ -42,3 +42,4 @@ Here is a list of filters.
 | [scanlines](scanlines)                     | Adds simple scanlines |
 | [screenshot](screenshot)                   | Takes a screenshot of the current desktop |
 | [sobel](sobel)                             | Applies edge detection |
+| [soft_noise](soft_noise)                   | Generates softer noise |
