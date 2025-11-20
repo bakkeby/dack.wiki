@@ -33,3 +33,4 @@ Here is a list of filters.
 | [modulation_glitch](modulation_glitch)  | Applies jitter, color modulation, noise and RGB separation |
 | [noise](noise)                          | Generates noise that corrupts pixels |
 | [pixelate](pixelate)                    | Pixelates the image based on block size |
+| [posterize](posterize)                  | Reduces the number of colors in the image |
