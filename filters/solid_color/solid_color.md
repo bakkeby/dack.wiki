@@ -4,6 +4,9 @@
 
 Simple filter that just draws a solid colour.
 
+This can be used if you prefer the simplicity of having a background that is a solid colour, or
+want that as the base image to apply other filters on.
+
 Example:
 
 **Before**

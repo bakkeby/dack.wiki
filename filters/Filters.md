@@ -44,3 +44,4 @@ Here is a list of filters.
 | [sobel](sobel)                             | Applies edge detection |
 | [soft_noise](soft_noise)                   | Generates softer noise |
 | [solid_color](solid_color)                 | Draws a solid colour |
+| [temperature](temperature)                 | Adjusts the colour balance of the image |
