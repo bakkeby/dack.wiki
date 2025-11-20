@@ -30,4 +30,7 @@ Posterize affecting the red channel only.
 ```
 ![posterize_after2.jpg](filters/posterize/posterize_after2.jpg)
 
+Also see:
+   - [posterize_bit_depth](posterize_bit_depth)
+
 Back to [[Filters]].

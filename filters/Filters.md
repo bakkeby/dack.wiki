@@ -3,34 +3,35 @@
 
 Here is a list of filters.
 
-| Filter                                  | Description                                                        |
-|-----------------------------------------|--------------------------------------------------------------------|
-| [bloom](bloom)                          | Creates the glow/bloom effect often seen in VHS glare, neon, or CRT scanlines |
-| [block_shuffle](block_shuffle)          | Divides the image into small tiles and then rearrange them in a semi-random pattern |
-| [blur](blur)                            | Simple blur that softens the image |
-| [brightness](brightness)                | Brightness adjustment, brightens or darkens the image |
-| [channels](channels)                    | Remove R, G and/or B channels from the image |
-| [chroma_crawl](chroma_crawl)            | Simulates analog-TV chroma crawl effects like shimmering |
-| [chroma_drift](chroma_drift)            | Adds horizontal or vertical chroma shift |
-| [color_bleed](color_bleed)              | Adds horizontal spreading of bright colours |
-| [contrast](contrast)                    | Allows for contrast to be increased or decreased |
-| [crt_effect](crt_effect)                | Combination of effects aiming to create a CRT look |
-| [drop_shadow](drop_shadow)              | Aims to create a drop shadow effect based on luminance |
-| [dual_kawase_blur](dual_kawase_blur)    | Dual kawase blur, performs multiple blur iterations for a smoother effect |
-| [emboss](emboss)                        | A relief filter (also referred to as emboss) |
-| [film_grain](film_grain)                | Adds film grain effect (additive noise) |
-| [flip](flip)                            | Flip the image horizontally and/or vertically |
-| [ghosting](ghosting)                    | Blends the image with a shifted copy |
-| [gradient_map](gradient_map)            | Applies a gradient color map based on the brightness of each pixel |
-| [grayscale](grayscale)                  | Makes the image grayscale |
-| [halftone](halftone)                    | Adds multi-pattern halftone effects with blend and jitter |
-| [horizontal_tear](horizontal_tear)      | Shifts pixels horizontally in a random manner creating glitch effects |
-| [hue](hue)                              | Applies hue rotation |
-| [image](image)                          | Loads an image to be blended on top of the wallpaper |
-| [invert](invert)                        | Inverts the colours in the image |
-| [logo](logo)                            | Draws a series of rectangles to make up a logo |
-| [mask](mask)                            | Loads an image to be used as an overlay mask |
-| [modulation_glitch](modulation_glitch)  | Applies jitter, color modulation, noise and RGB separation |
-| [noise](noise)                          | Generates noise that corrupts pixels |
-| [pixelate](pixelate)                    | Pixelates the image based on block size |
-| [posterize](posterize)                  | Reduces the number of colors in the image |
+| Filter                                     | Description                                                        |
+|--------------------------------------------|--------------------------------------------------------------------|
+| [bloom](bloom)                             | Creates the glow/bloom effect often seen in VHS glare, neon, or CRT scanlines |
+| [block_shuffle](block_shuffle)             | Divides the image into small tiles and then rearrange them in a semi-random pattern |
+| [blur](blur)                               | Simple blur that softens the image |
+| [brightness](brightness)                   | Brightness adjustment, brightens or darkens the image |
+| [channels](channels)                       | Remove R, G and/or B channels from the image |
+| [chroma_crawl](chroma_crawl)               | Simulates analog-TV chroma crawl effects like shimmering |
+| [chroma_drift](chroma_drift)               | Adds horizontal or vertical chroma shift |
+| [color_bleed](color_bleed)                 | Adds horizontal spreading of bright colours |
+| [contrast](contrast)                       | Allows for contrast to be increased or decreased |
+| [crt_effect](crt_effect)                   | Combination of effects aiming to create a CRT look |
+| [drop_shadow](drop_shadow)                 | Aims to create a drop shadow effect based on luminance |
+| [dual_kawase_blur](dual_kawase_blur)       | Dual kawase blur, performs multiple blur iterations for a smoother effect |
+| [emboss](emboss)                           | A relief filter (also referred to as emboss) |
+| [film_grain](film_grain)                   | Adds film grain effect (additive noise) |
+| [flip](flip)                               | Flip the image horizontally and/or vertically |
+| [ghosting](ghosting)                       | Blends the image with a shifted copy |
+| [gradient_map](gradient_map)               | Applies a gradient color map based on the brightness of each pixel |
+| [grayscale](grayscale)                     | Makes the image grayscale |
+| [halftone](halftone)                       | Adds multi-pattern halftone effects with blend and jitter |
+| [horizontal_tear](horizontal_tear)         | Shifts pixels horizontally in a random manner creating glitch effects |
+| [hue](hue)                                 | Applies hue rotation |
+| [image](image)                             | Loads an image to be blended on top of the wallpaper |
+| [invert](invert)                           | Inverts the colours in the image |
+| [logo](logo)                               | Draws a series of rectangles to make up a logo |
+| [mask](mask)                               | Loads an image to be used as an overlay mask |
+| [modulation_glitch](modulation_glitch)     | Applies jitter, color modulation, noise and RGB separation |
+| [noise](noise)                             | Generates noise that corrupts pixels |
+| [pixelate](pixelate)                       | Pixelates the image based on block size |
+| [posterize](posterize)                     | Reduces the number of colors in the image |
+| [posterize_bit_depth](posterize_bit_depth) | Reduces the bit depth of the image |
