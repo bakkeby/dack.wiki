@@ -10,7 +10,7 @@ Example:
 
 ![invert_before.jpg](filters/invert/invert_before.jpg)
 
-**invert**
+**Invert**
 
 ```rb
 { effect = "invert", params = ( ) },

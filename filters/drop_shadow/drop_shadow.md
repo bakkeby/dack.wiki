@@ -6,7 +6,7 @@
 | size                     | float               | 12.0          | Size of shadow                  |
 | noise                    | float, 0.0 to 1.0   | 0.0           |                                 |
 | blend mode               | string              | normal        | See [blending_modes](blending_modes) |
-| knockout (?)             | boolean, 0 or 1     | 0             | whether the filter is allowed to knock out the pixels the shadow is created for |
+| knockout (?)             | boolean, 0 or 1     | 0             | Whether the filter is allowed to knock out the pixels the shadow is created for |
 | tint                     | hex value, e.g. #FF0000 | black     | The colour of the shadow        |
 
 This filter aims to create a drop shadow effect. This is something that is normally done on a
