@@ -47,3 +47,4 @@ Here is a list of filters.
 | [temperature](temperature)                 | Adjusts the colour balance of the image |
 | [tint](tint)                               | Blend each pixel with a tint color |
 | [vignette](vignette)                       | Adds a vignette around all monitors |
+| [vhs_jitter](vhs_jitter)                   | Simulates the VHS jitter effect |
