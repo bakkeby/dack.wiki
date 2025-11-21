@@ -1,6 +1,6 @@
 <ul>
   <!--<li><a href="Installation">Installation</a></li>-->
-  <!--<li><a href="Configuration">Configuration</a></li>-->
+  <li><a href="Configuration">Configuration</a></li>
   <li>
       <a href="Filters">Filters</a>
       <ul>
