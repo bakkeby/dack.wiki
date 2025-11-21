@@ -2,7 +2,7 @@
 |--------------------------|---------------------|---------------|---------------------------------|
 | path                     | string              |               | Path to image file or directory |
 | blend strength           | float, 0.0 to 1.0   | 1.0           |                                 |
-| blend mode               | string              | "overlay"     | See [blending_modes](blending_modes) |
+| blend mode               | string              | "overlay"     | See [blending modes](Blending_modes) |
 
 This filter loads an image to be used as an overlay mask, as in an image that is tiled repeated
 across the entire wallpaper.

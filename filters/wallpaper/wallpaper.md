@@ -2,7 +2,7 @@
 |--------------------------|---------------------|---------------|---------------------------------|
 | path                     | string              |               | Path to image file or directory |
 | blend strength           | float, 0.0 to 1.0   | 1.0           |                                 |
-| blend mode               | string              | normal        | See [blending_modes](blending_modes) |
+| blend mode               | string              | normal        | See [blending modes](Blending_modes) |
 
 This filter loads a wallpaper image from a file.
 

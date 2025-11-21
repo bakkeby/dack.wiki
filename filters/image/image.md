@@ -3,7 +3,7 @@
 | path                     | string              |               | Path to image file or directory |
 | target monitor           | int, xrandr index   | 0             | Primary monitor is 0            |
 | blend strength           | float, 0.0 to 1.0   | 1.0           |                                 |
-| blend mode               | string              | normal        | See [blending_modes](blending_modes) |
+| blend mode               | string              | normal        | See [blending modes](Blending_modes) |
 | position                 | string              | "center"      | "center", "tile" or "relative"  |
 | relative X position      | int                 | 0             |                                 |
 | relative Y position      | int                 | 0             |                                 |
