@@ -1,6 +1,3 @@
-
-
-
 Here is a list of filters.
 
 | Filter                                     | Description                                                        |
@@ -51,3 +48,7 @@ Here is a list of filters.
 | [vhs_warp_chroma](vhs_warp_chroma)         | Adds VHS distortion |
 | [wallpaper](wallpaper)                     | Loads a wallpaper image from a file |
 | [wave_distortion](wave_distortion)         | Generates wave distortion |
+
+And here are a few additional examples:
+   - [Filter Combinations](Filter_Combinations)
+
