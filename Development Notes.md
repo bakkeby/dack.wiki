@@ -58,8 +58,9 @@ or
 `XSetWindowBackgroundPixmap`
 
 Option 1) is so simple that it would really be the ideal solution here. But, then you find out that
-compositors can't actually read these graphics and you end up with a pitch black background if
-you use a compositor.
+compositors can't read the graphics drawn on the root window and you end up with a pitch black
+background if you use a compositor. Well, it would be *technically* possible to read the wallpaper
+from the root window, but modern compositors do not and expect a pixmap instead.
 
 Assuming that you want to support compositors then you'll be using method number 2) for setting
 the wallpaper.
